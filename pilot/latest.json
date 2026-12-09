@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "DSC-Chat 0.2.1",
-  "pub_date": "2026-12-09T16:18:56.576110+00:00",
+  "version": "0.2.3",
+  "notes": "DSC-Chat 0.2.3",
+  "pub_date": "2026-12-09T16:55:21.362296+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/XceedIT-JH/DSC-Chat-Releases/releases/download/v0.2.1/DSC-Chat_0.2.1_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUlRtMGtuOEZDYWVOZ09LVFZ4enpKQ3ZRUzlhT3Z2a1lyVmN1Zkp6cTBiWkx3M3ByS09zNEtBeXdlanQ0SjRoa09POFpsYzRWTm13N3JYZUFMRDFBWkZpZDFOZnVWeVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMzMTM0CWZpbGU6RFNDLUNoYXRfMC4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi4xClhKbVlzUk9qSHUwcGJySFNkbWV5SXRNM3pDTU42a09HWVJ6UVlJWmR3OUdZckdra0FoZGZzY0FoRGk2SklNSlhMcmV3bXpQdG91eERQRTRMSmJEeURRPT0K"
+      "url": "https://github.com/XceedIT-JH/DSC-Chat-Releases/releases/download/v0.2.3/DSC-Chat_0.2.3_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUlRtMGtuOEZDYVl3RWlRR1FvTWx4b2JPQjNSb2lQNk5IbHFpS1dMVE5kQWM4OUJ2RWZtdEVwUk1hdGRvQUVSeEFib21vT0thby8yeTU3L0tpSWtrbmZGbU1xYm9jSXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM1MzE5CWZpbGU6RFNDLUNoYXRfMC4yLjNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi4zCndRc0NndzVEUkFTTUFWOTVReURyWjR2eEI3SEUzY0RCTkJBV25UakVqc3VOMWJ2eWFNK0VtYzJyWnRhdWNnbmYrOWx0K2F1SGo3MW01WExYQWhQWENnPT0K"
     }
   }
 }
